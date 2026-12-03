@@ -109,7 +109,7 @@ class TextEditScreen(
                 modifier = Modifier.background(LightThemeTokens.colors.background),
                 submitLabel = submitLabel,
                 singleLine = singleLine,
-                initialCaps = initial.isEmpty() && !singleLine,
+                autoCapitalize = initial.isEmpty() && !singleLine,
                 leftBottomBarItem = if (noteTools) {
                     LightBarButton.Text(text = "B", contentDescription = "Bold") {
                         val sel = state.selection
